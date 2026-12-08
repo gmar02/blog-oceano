@@ -2,7 +2,7 @@ title: "Blog Oceano"
 description: "Ensaios sobre arquitetura e design de software."
 
 lang: pt-BR
-theme: centrarium
+theme: minimal
 
 plugins:
   - jekyll-feed
