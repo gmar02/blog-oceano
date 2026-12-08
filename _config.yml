@@ -1,0 +1,9 @@
+title: "Blog Oceano"
+description: "Ensaios sobre arquitetura e design de software."
+
+lang: pt-BR
+theme: minima
+
+plugins:
+  - jekyll-feed
+
